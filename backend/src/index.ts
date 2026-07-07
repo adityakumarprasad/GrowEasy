@@ -1,10 +1,10 @@
+import dotenv from 'dotenv';
+// Load environment variables immediately before class constructors run
+dotenv.config();
+
 import express, { Request, Response, NextFunction } from 'express';
 import cors from 'cors';
-import dotenv from 'dotenv';
 import importRoutes from './routes/import.routes.js';
-
-// Load environment variables
-dotenv.config();
 
 const app = express();
 const port = process.env.PORT || 3001;
