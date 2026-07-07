@@ -103,7 +103,7 @@ export class AIService {
     }
     const genAI = new GoogleGenerativeAI(apiKey || 'dummy-key');
     this.model = genAI.getGenerativeModel({
-      model: 'gemini-2.0-flash',
+      model: 'gemini-3.5-flash',
       generationConfig: {
         temperature: 0.1,
         topP: 0.95,
