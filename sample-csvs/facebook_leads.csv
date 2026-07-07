@@ -1,0 +1,5 @@
+id,created_time,full_name,email,phone_number,city,platform,ad_name,ad_set_name,campaign_name,is_organic
+101,2026-05-10 09:15:00,Amit Sharma,amit.sharma@gmail.com,+919876543210,Mumbai,Facebook,Brand Awareness Ad,Mumbai Targeting,Q2 Campaign,No
+102,2026-05-10 09:20:00,Neha Gupta,neha.gupta@yahoo.com,+919876543211,Delhi,Facebook,Lead Gen Ad,Delhi NCR,Q2 Campaign,No
+103,2026-05-10 09:25:00,Robert Williams,robert.w@outlook.com,+14155551234,San Francisco,Facebook,US Expansion,US West Coast,International Push,No
+104,2026-05-10 09:30:00,Empty Lead,,,,Facebook,Test Ad,Test Set,Test Campaign,Yes

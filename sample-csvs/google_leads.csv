@@ -1,0 +1,5 @@
+Campaign,Ad Group,Click Type,Date,Customer ID,First Name,Last Name,Phone,Email,Country,Region,City,Lead Status,Conversion Action
+Search Campaign,Brand Keywords,Headline,2026-06-01,C-1001,Arjun,Nair,+918899001122,arjun.nair@email.com,India,Kerala,Kochi,Qualified Lead,Form Submit
+Search Campaign,Generic Keywords,Headline,2026-06-01,C-1002,Lisa,Chen,+6591234567,lisa.chen@email.com,Singapore,,Singapore,Converted,Phone Call
+Display Campaign,Remarketing,Image,2026-06-02,C-1003,Mohammed,Al-Rashid,+971501234567,m.rashid@email.com,UAE,Dubai,Dubai,New Lead,Website Visit
+Display Campaign,Prospecting,Image,2026-06-02,C-1004,No,Data,,,Unknown,,,Junk Lead,None
