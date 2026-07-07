@@ -7,10 +7,10 @@ const app = express();
 const port = process.env.PORT || 3001;
 const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:3000';
 
-// Enable CORS
+// Enable CORS dynamically for all client origins
 app.use(
   cors({
-    origin: [frontendUrl, 'http://localhost:3000'],
+    origin: true,
     credentials: true,
   })
 );
