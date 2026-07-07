@@ -1,8 +1,8 @@
 # GrowEasy AI-Powered CSV Importer
 
-An intelligent CSV-to-CRM lead converter that uses **Google Gemini 2.0 Flash** to automatically map custom, inconsistent CSV layouts into the GrowEasy CRM schema.
+An intelligent CSV-to-CRM lead converter that uses **Google Gemini 3.5 Flash** to automatically map custom, inconsistent CSV layouts into the GrowEasy CRM schema.
 
-Evaluated for the **Software Developer (Intern / Full-Time)** assignment.
+
 
 ---
 
@@ -10,11 +10,9 @@ Evaluated for the **Software Developer (Intern / Full-Time)** assignment.
 
 1. **AI-Powered Field Mapping**: Maps unknown columns, translations, abbreviations, or inconsistent headers (e.g. `WhatsApp` to `mobile_without_country_code`, or `Status` to `crm_status`) semantically.
 2. **Batch Processing with Backoff**: Batches records in chunks of 20 and processes them with a sequential pipeline, incorporating exponential backoff retry logic to safeguard against rate limiting.
-3. **Obsidian Glass Design System**: A premium dark-themed UI built purely with vanilla CSS variables and custom animations.
-4. **Client-side Fast Parsing**: Parses CSV files on the fly using `PapaParse` for instant preview tables.
-5. **Table Virtualization**: Implements custom row rendering virtualization for the preview, results, and skipped record tables, maintaining a constant 60 FPS scroll.
-6. **Detailed Skip Reason Reporting**: Identifies invalid records (lacking email and mobile) and outlines precise validation skip reasons.
-7. **CSV Exporting**: Download successfully extracted CRM records back to a standardized CSV format with one click.
+3. **Table Virtualization**: Implements custom row rendering virtualization for the preview, results, and skipped record tables, maintaining a constant 60 FPS scroll.
+4. **Detailed Skip Reason Reporting**: Identifies invalid records (lacking email and mobile) and outlines precise validation skip reasons.
+5. **CSV Exporting**: Download successfully extracted CRM records back to a standardized CSV format with one click.
 
 ---
 
@@ -86,7 +84,7 @@ npm run dev
 ---
 
 ## 🧠 AI Mapping Configuration
-- **Model**: `gemini-2.0-flash`
+- **Model**: `gemini-3.5-flash`
 - **Temperature**: `0.1` (low temperature yields deterministic, accurate mappings)
 - **Batch Size**: `20 records`
 - **Rate Limit Safety**: Exponential backoff retry logic (attempts 3 times with 2s, 4s, 8s delays)
